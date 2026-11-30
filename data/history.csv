@@ -46248,3 +46248,38 @@ sifra,tip,stanica,datum_vrijeme,T,RR,vjetar,smjer_kod,udar,insolacija,pritisak
 02VELK30,klimatološka,Velika,29.11.2026 23:00,-4.97,,,,,,
 02VELM20,klimatološka,Velimlje,29.11.2026 23:00,-1.40,0.00,1.20,10,1.60,,
 02VIRP20,klimatološka,Virpazar,29.11.2026 23:00,3.40,0.00,,,,,
+02BAR010,glavna,Bar,30.11.2026 04:40,8.70,0.00,5.30,6,15.70,0.6,1020.2
+02BERA20,glavna,Berane,30.11.2026 04:00,-3.05,0.00,0.90,2,2.60,,946.32
+02CTNJ10,glavna,Cetinje,30.11.2026 04:30,-2.90,0.00,0.40,20,,0.0,946.6
+02HNOV10,glavna,Herceg Novi,30.11.2026 04:30,4.80,0.00,1.30,24,,0.4,1016.3
+02KOLS10,glavna,Kolašin,30.11.2026 04:40,-5.10,0.00,4.90,32,,0.0,915.5
+02NIKS10,glavna,Nikšić,30.11.2026 04:40,1.30,0.00,0.90,22,,0.0,945.9
+02PDGR10,glavna,Podgorica,30.11.2026 04:40,6.20,0.00,5.60,2,,0.0,1016.8
+02PLJV10,glavna,Pljevlja,30.11.2026 04:40,-5.30,0.00,0.30,2,,0.1,936.7
+02ULCN10,glavna,Ulcinj,30.11.2026 04:40,4.30,0.00,10.40,6,,0.2,1021.8
+02ZBLJ10,glavna,Žabljak,30.11.2026 04:40,-9.50,0.00,1.60,6,2.60,1.5,858.9
+02BOAN30,klimatološka,Boan,30.11.2026 04:00,-6.34,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,30.11.2026 04:00,-3.88,,,,,,
+02BUDV20,klimatološka,Budva,30.11.2026 04:00,6.28,,,,,,
+02CRKV30,klimatološka,Crkvice,30.11.2026 04:00,-4.30,,,,,,
+02DANL20,klimatološka,Danilovgrad,30.11.2026 04:00,-0.10,0.00,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,30.11.2026 04:00,-4.62,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,30.11.2026 04:00,-8.87,,,,,,
+02GRAD30,klimatološka,Gradac,30.11.2026 04:00,-6.95,,,,,,
+02IVKO30,klimatološka,Ivanova korita,30.11.2026 04:00,-2.83,0.00,,,,,
+02KOSA30,klimatološka,Kosanica,30.11.2026 04:00,-8.63,,,,,,
+02KOVR30,klimatološka,Kovren,30.11.2026 04:00,-8.48,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,30.11.2026 04:06,10.40,,,,,,
+02MAMO30,klimatološka,Manastir Morača,30.11.2026 04:00,-0.82,,,,,,
+02MATE30,klimatološka,Matesevo,30.11.2026 04:00,-5.59,0.00,,,,,
+02MOKR30,klimatološka,Mokro,30.11.2026 04:00,-8.48,,,,,,
+02NJGV30,klimatološka,Njegovuđa,30.11.2026 04:00,-7.74,,,,,,
+02PLZN20,klimatološka,Pluzine,30.11.2026 04:00,-2.34,0.00,7.90,2,12.30,,
+02POSC30,klimatološka,Pošćenje,30.11.2026 04:00,-6.84,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,30.11.2026 04:00,-2.80,,,,,,
+02STAB30,klimatološka,Stabna,30.11.2026 04:00,-2.85,,,,,,
+02STIT30,klimatološka,Štitarica,30.11.2026 04:00,-5.78,,,,,,
+02UBLI20,klimatološka,Ubli,30.11.2026 04:00,-1.74,,,,,,
+02VELK30,klimatološka,Velika,30.11.2026 04:00,-5.27,,,,,,
+02VELM20,klimatološka,Velimlje,30.11.2026 04:00,-3.60,0.00,1.00,4,1.40,,
+02VIRP20,klimatološka,Virpazar,30.11.2026 04:00,1.10,0.00,,,,,
